@@ -1,19 +1,22 @@
 export const profile = {
-  name: "あなたの名前",
-  role: "Webエンジニアを目指す学生",
+  name: "和田 勇斗",
+  role: "AIエンジニアを目指しています",
   introduction:
-    "HTML、CSS、JavaScript、Reactを学びながら、使う人に伝わるWebサイトを制作しています。",
+    "AI技術やプログラミングに興味があり、AIを活用したアプリケーション開発について学んでいます。将来はAIエンジニアとして、人々の生活を便利にするサービスを作りたいです。",
   location: "京都",
   skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
   learningGoals: [
-    "Webサイトの目的に合わせて情報を設計する",
-    "ReactとNext.jsの役割の違いを説明する",
-    "自分で制作したWebサイトを公開し、改善を続ける",
-  ],
+  "Pythonを使ったプログラミングを習得する",
+  "AI・機械学習の基礎を学ぶ",
+  "AIを活用したアプリケーションを開発する",
+  "AIエンジニアとして活躍する",
+],
   links: [
     {
       label: "GitHub",
-      href: "https://github.com/",
+      href: "https://github.com/wada-yuto-1210",
+    
+    
     },
   ],
 } as const;
